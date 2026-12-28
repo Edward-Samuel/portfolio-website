@@ -1,15 +1,18 @@
-import { Suspense, lazy, useEffect, useState } from 'react'
+import { Suspense, lazy, useEffect, useRef, useState } from 'react'
 import { FaGithub, FaLinkedin, FaYoutube, FaChevronDown, FaFilePdf } from 'react-icons/fa'
 import { MdEmail } from 'react-icons/md'
 import { greetings, profile } from '../data.js'
 import { buildGmailUrl } from '../utils/contactLinks.js'
 import { useShouldLoad3D } from '../hooks/useShouldLoad3D.js'
 import AvatarFallback, { AvatarSkeleton } from './AvatarFallback.jsx'
+import './Hero.css'
 
 const AvatarModel = lazy(() => import('./AvatarModel.jsx'))
 
 function Hero() {
   const [index, setIndex] = useState(0)
+  const [show3D, setShow3D] = useState(false)
+  const lastTapRef = useRef(0)
   const shouldLoad3D = useShouldLoad3D()
 
   useEffect(() => {
@@ -25,16 +28,61 @@ function Hero() {
     if (about) about.scrollIntoView({ behavior: 'smooth' })
   }
 
+  const handlePhotoActivate = (e) => {
+    if (e.detail === 0) {
+      setShow3D(true)
+      return
+    }
+
+    const now = Date.now()
+    if (now - lastTapRef.current < 350 || e.detail >= 2) {
+      lastTapRef.current = 0
+      setShow3D(true)
+    } else {
+      lastTapRef.current = now
+    }
+  }
+
   return (
     <section id="home" className="hero">
       <div className="hero__content">
         <div className="hero__photo">
-          {shouldLoad3D ? (
-            <Suspense fallback={<AvatarSkeleton />}>
-              <AvatarModel placeholder={<AvatarFallback />} />
-            </Suspense>
+          {show3D && shouldLoad3D ? (
+            <div className="avatar__stage">
+              <Suspense
+                fallback={
+                  <div className="avatar">
+                    <AvatarSkeleton />
+                  </div>
+                }
+              >
+                <AvatarModel placeholder={<AvatarFallback />} />
+              </Suspense>
+              <button
+                type="button"
+                className="avatar__toggle"
+                onClick={() => setShow3D(false)}
+                aria-label="Switch back to photo"
+              >
+                View photo
+              </button>
+            </div>
+          ) : shouldLoad3D ? (
+            <button
+              type="button"
+              className="avatar avatar__trigger"
+              onClick={handlePhotoActivate}
+              aria-label={`Double-tap to view interactive 3D avatar of ${profile.firstName} ${profile.lastName}`}
+            >
+              <AvatarFallback />
+              <span className="avatar__hint" aria-hidden="true">
+                Double-tap for 3D
+              </span>
+            </button>
           ) : (
-            <AvatarFallback />
+            <div className="avatar">
+              <AvatarFallback />
+            </div>
           )}
         </div>
 

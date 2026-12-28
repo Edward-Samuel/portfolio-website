@@ -1,0 +1,62 @@
+.avatar__inner {
+  position: relative;
+}
+
+.avatar__stage {
+  position: relative;
+}
+
+.avatar__trigger {
+  display: block;
+  padding: 0;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+  touch-action: manipulation;
+  user-select: none;
+  transition: transform var(--transition), border-color var(--transition), box-shadow var(--transition);
+}
+
+.avatar__trigger:hover {
+  transform: translateY(-2px);
+  border-color: var(--accent);
+  box-shadow: 0 12px 32px rgba(108, 99, 255, 0.22);
+}
+
+.avatar__trigger:focus-visible,
+.avatar__toggle:focus-visible {
+  outline: 2px solid var(--accent-end);
+  outline-offset: 3px;
+}
+
+.avatar__hint,
+.avatar__toggle {
+  position: absolute;
+  right: 12px;
+  bottom: 12px;
+  z-index: 2;
+  padding: 0.4rem 0.75rem;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  background: rgba(10, 10, 15, 0.78);
+  backdrop-filter: blur(8px);
+  color: var(--text-primary);
+  font-family: var(--font-family);
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  line-height: 1;
+}
+
+.avatar__toggle {
+  cursor: pointer;
+  transition: border-color var(--transition), background var(--transition);
+}
+
+.avatar__toggle:hover {
+  border-color: var(--accent);
+  background: rgba(22, 27, 34, 0.92);
+}
