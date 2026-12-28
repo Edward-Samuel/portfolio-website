@@ -11,9 +11,9 @@ export const profile = {
   github: "https://github.com/Edward-Samuel",
   youtube: "https://www.youtube.com/@samsworld19-w2l",
   resume:
-    "https://drive.google.com/file/d/11CI6QM_c3zVDpP9NLKkkh-5yr3b5ptin/view?usp=sharing",
+    "https://drive.google.com/file/d/1-Mc8bQ8g-5_y4VKQY0BDGsVhfatGDqiw/view?usp=sharing",
   resumeDownload:
-    "https://drive.google.com/uc?export=download&id=11CI6QM_c3zVDpP9NLKkkh-5yr3b5ptin",
+    "https://drive.google.com/uc?export=download&id=1-Mc8bQ8g-5_y4VKQY0BDGsVhfatGDqiw",
   resumeFallback: "/Profile.pdf",
   summary:
     "I am an AI & Data Science graduate from Coimbatore Institute of Technology (CIT) with a passion for building intelligent, data-driven solutions that solve real-world problems. My interests span artificial intelligence, machine learning, data science, computer vision, and full-stack development, with hands-on experience developing end-to-end applications.\n\nI have built projects in AI-powered healthcare, computer vision, web content extraction, and GPS-based toll automation, leveraging technologies such as Python, Flask, React, FastAPI, MongoDB, MySQL, and modern AI frameworks. I enjoy transforming complex ideas into practical, user-centric solutions that are scalable and impactful.\n\nI am particularly interested in applying AI across healthcare, education, and smart mobility, while continuously exploring emerging technologies such as generative AI, large language models (LLMs), and agentic AI. As a lifelong learner, I am eager to collaborate with innovative teams, contribute to meaningful products, and create technology that delivers measurable real-world impact.",
