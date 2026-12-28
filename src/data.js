@@ -181,6 +181,12 @@ export const projects = [
       "SSE",
     ],
     icon: "FaRobot",
+    overview: {
+      src: "/project-overviews/rag-chatbot-ui.png",
+      alt: "RAG-Based Chatbot dark-mode interface showing chat history, Q&A panel, and document manager",
+      fit: "cover",
+      label: "Live UI",
+    },
     github: "https://github.com/Edward-Samuel/RAG-based-chatbot",
     live: "https://rag-based-chatbot-seven.vercel.app/",
   },
