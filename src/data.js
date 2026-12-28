@@ -4,7 +4,7 @@ export const profile = {
   initials: "ES",
   photo: "/edward-samuel-profile.jpeg",
   tagline:
-    "Junior AI/ML Developer @Justo Global | AI & ML Enthusiast | Python Developer | CIT ’26",
+    "Junior AI/ML Developer @JustoGlobal | LLM, RAG & Agentic AI | CIT ’26",
   email: "edwardsamuel9697@gmail.com",
   location: "Coimbatore, Tamil Nadu, India",
   linkedIn: "https://www.linkedin.com/in/edwardsamuel13",
@@ -16,7 +16,7 @@ export const profile = {
     "https://drive.google.com/uc?export=download&id=1-Mc8bQ8g-5_y4VKQY0BDGsVhfatGDqiw",
   resumeFallback: "/Profile.pdf",
   summary:
-    "I am an AI & Data Science graduate from Coimbatore Institute of Technology (CIT) with a passion for building intelligent, data-driven solutions that solve real-world problems. My interests span artificial intelligence, machine learning, data science, computer vision, and full-stack development, with hands-on experience developing end-to-end applications.\n\nI have built projects in AI-powered healthcare, computer vision, web content extraction, and GPS-based toll automation, leveraging technologies such as Python, Flask, React, FastAPI, MongoDB, MySQL, and modern AI frameworks. I enjoy transforming complex ideas into practical, user-centric solutions that are scalable and impactful.\n\nI am particularly interested in applying AI across healthcare, education, and smart mobility, while continuously exploring emerging technologies such as generative AI, large language models (LLMs), and agentic AI. As a lifelong learner, I am eager to collaborate with innovative teams, contribute to meaningful products, and create technology that delivers measurable real-world impact.",
+    "AI/ML Developer experienced in building LLM-powered applications, multi-agent systems, RAG pipelines, and intelligent automation workflows. Skilled in AI model integration, vector databases, and backend development for real-world AI solutions.\n\nB.Tech graduate in Artificial Intelligence and Data Science from Coimbatore Institute of Technology (CIT ’26, CGPA 9.0), with hands-on work spanning document analysis, regulatory compliance, semantic video search, healthcare AI assistants, computer vision, and full-stack web engineering.",
 };
 
 export const greetings = [
@@ -40,81 +40,88 @@ export const navLinks = [
 export const bio = {
   paragraph: profile.summary,
   education: {
-    degree: "Bachelor of Technology – Artificial Intelligence and Data Science",
+    degree: "B.Tech. Artificial Intelligence and Data Science",
     college: "Coimbatore Institute of Technology",
-    duration: "November 2022 – May 2026",
+    duration: "2022 – 2026 · CGPA: 9.0",
   },
 };
 
 export const skills = [
   {
-    category: "Top Skills",
-    items: [
-      "AI Application Development",
-      "Full-Stack Web Development",
-      "API Integration & Backend Services",
-    ],
-  },
-  {
-    category: "Languages & Frameworks",
+    category: "Programming",
     items: [
       "Python",
+      "SQL",
+      "Shell Scripting",
       "JavaScript / TypeScript",
       "Java",
-      "React",
-      "Flask",
-      "FastAPI",
-      "Node.js / Express",
-      "HTML",
-      "Jinja2",
     ],
   },
   {
-    category: "Data & AI",
+    category: "AI / ML",
     items: [
-      "Machine Learning",
+      "RAG",
       "NLP",
-      "Agentic AI",
-      "Feature Engineering",
-      "Model Training",
-      "Symptom Analysis",
       "Computer Vision (CNN, ResNet, ViT)",
-      "Data Analysis",
+      "LLMs",
+      "MCP",
+      "Agentic AI",
+      "Prompt Engineering",
+      "BERT",
+      "Workflow Automation (n8n)",
     ],
   },
   {
-    category: "Databases & Tools",
+    category: "Databases & Vector Stores",
     items: [
-      "MongoDB",
-      "MySQL",
       "PostgreSQL",
-      "Git / GitHub",
+      "MySQL",
+      "MongoDB",
+      "Redis",
+      "Qdrant",
+      "Pinecone",
+    ],
+  },
+  {
+    category: "Frameworks & Tools",
+    items: [
+      "FastAPI",
+      "Flask",
+      "React",
+      "Node.js / Express",
+      "Grafana",
       "REST APIs",
-      "Webhooks",
-      "JSON",
+      "OAuth 2.0",
+      "Git / GitHub",
       "Chrome Extension Development",
     ],
   },
   {
-    category: "Certifications",
+    category: "Certifications & Achievements",
     items: [
-      "500 difficulty rating",
-      "Java (Basic)",
-      "Object Oriented Programming – Basics to Advance (Java OOP)",
-      "SQL (Basic)",
-      "Data Analysis Using Python",
+      "SQL and Relational Database 101 by IBM",
+      "Data Analysis with Python",
+      "Department-level Hackathon: Secured 3rd place",
     ],
   },
 ];
 
 export const experiences = [
   {
-    role: "Data Science Intern",
-    company: "Justo Global",
-    duration: "February 2026 – Present",
+    role: "Junior AI/ML Developer",
+    company: "JustoGlobal",
+    duration: "August 2026 – Present",
     location: "Coimbatore",
     description:
-      "Developed AI-powered bot detection, automated email alerting, and enterprise AI solutions for the ARK AI platform.\n\nBuilt Retrieval-Augmented Generation (RAG) pipelines and AI assistants using Gloo AI Studio for intelligent knowledge retrieval.\n\nImplemented video ingestion, semantic search, and natural language querying over YouTube and enterprise video content.\n\nEnhanced image and video content moderation with OpenCLIP by developing deployment-ready MLOps pipelines for NSFW detection.\n\n",
+      "Developed LLM-powered AI applications using RAG, prompt engineering, and workflow automation.\n\nBuilt AI-driven document analysis and regulatory compliance systems.\n\nImplemented automated web crawling, embeddings, and vector indexing pipelines.\n\nDeveloped AI backend services with FastAPI, PostgreSQL, Redis, Qdrant, and n8n.",
+  },
+  {
+    role: "Data Scientist Intern",
+    company: "JustoGlobal",
+    duration: "February 2026 – July 2026",
+    location: "Coimbatore",
+    description:
+      "Configured Grafana dashboards and alerts to detect bot attacks and anomalous traffic in real time.\n\nTrained and optimized ML models for content moderation to filter out NSFW content.\n\nImplemented video ingestion, semantic search, and natural language querying over YouTube and enterprise video content.",
   },
   {
     role: "Full Stack AI Developer",
@@ -122,7 +129,7 @@ export const experiences = [
     duration: "July 2025 – June 2026",
     location: "",
     description:
-      "Led development of the MediBot AI Medical Assistant Platform end-to-end, including architecture, feature implementation, and deployment workflows. Built core modules for symptom intake, AI-driven response generation, and patient-facing chat flows while improving reliability, response quality, and usability. Delivered secure user authentication, medical conversation history management, and API integrations for model and backend services. Optimized performance and reduced production issues through code reviews, debugging, and test coverage improvements. Collaborated across product and technical priorities to ship features on schedule and support ongoing platform scaling.\n\nTech Stack: Python, JavaScript/TypeScript, React, Node.js/Express or FastAPI, OpenAI API / LLM integration, REST APIs, JSON, Webhooks, PostgreSQL or MongoDB, Git/GitHub",
+      "Developed MediBot, an Agentic AI healthcare assistant with 6 specialized AI agents supporting 13 languages and voice interaction.\n\nIntegrated Gemini, Pinecone, and Tavily for RAG-based medical information retrieval and real-time web search.\n\nAutomated 3 appointment management operations (booking, rescheduling, and cancellation) using the Google Calendar API and OAuth 2.0.",
   },
   {
     role: "Mini Project – iCliniq",
@@ -130,7 +137,7 @@ export const experiences = [
     duration: "August 2024 – April 2025",
     location: "",
     description:
-      "Developed an AI-powered medical assistant that predicts possible diseases based on user-inputted symptoms and EHR/EMR data. The system uses ML models to analyze symptoms, track patient history, and provide recommendations through a user-friendly web interface. Integrated with MongoDB for secure medical data handling and supports both backend (Flask) and frontend (React) applications.\n\nTech Stack: Python (FastAPI), Machine Learning (Symptom Analysis, NLP), MongoDB\n\nKey Skills: AI/ML, Healthcare Analytics, Web Development, Data Engineering, Model Deployment",
+      "Attained 95.6% diagnostic accuracy using hybrid ML and rule-based logic over symptom and EHR/EMR data.\n\nLeveraged pre-trained BERT models for real-time symptom analysis, improving speed by 30%.",
   },
   {
     role: "Software Developer Internship",
@@ -138,15 +145,15 @@ export const experiences = [
     duration: "January 2025 – February 2025",
     location: "",
     description:
-      "Designed and trained multiple deep learning models using CNN (ResNet) and Vision Transformer (ViT) architectures. Achieved a 97% testing accuracy in disease classification across multiple paddy leaf conditions. Collaborated with a small R&D team and contributed via GitHub to streamline code and experiment tracking.",
+      "Delivered 97% test accuracy using CNN (ResNet) and Vision Transformer (ViT) models on a dataset of 1,200+ paddy leaf images.\n\nCut manual disease diagnosis time by 80% through automated inference.",
   },
   {
-    role: "Mini Project – Samsung Prism",
+    role: "Mini Project – Samsung PRISM",
     company: "Samsung R&D Institute India – Bangalore",
     duration: "July 2024 – February 2025",
     location: "",
     description:
-      "Developed a machine learning-based browser reader mode for webpage readability detection and content extraction. The system detects whether a webpage is readable with >95% accuracy and extracts clean content without ads, banners, or popups. Integrated with Chrome as an extension, supporting multiple languages and optimized for mobile devices.\n\nTech Stack: Python, ML (Feature Engineering, Model Training), Web Crawling, DOM Parsing, Chrome Extension Development\n\nKey Skills: AI/ML, NLP, Feature Engineering, Web Scraping, Model Deployment",
+      "Implemented ML algorithms achieving 96% accuracy in isolating primary webpage content from ads and noise.\n\nEnhanced readability and accessibility for 1,000+ test users by removing irrelevant UI components.\n\nMinimized average page load clutter by 85%, improving focus and user experience.",
   },
   {
     role: "Intern – Intel Unnati",
@@ -154,23 +161,23 @@ export const experiences = [
     duration: "May 2024 – July 2024",
     location: "",
     description:
-      "Developed a Flask-based web application that automates toll collection using GPS tracking. The system calculates toll charges based on vehicle movement within a geofenced area, updates balances in a MySQL database, and visualizes routes using Folium maps. Integrated Geopy for distance calculations and built a user-friendly interface for seamless interaction.\n\nTech Stack: Python (Flask, Geopy, Folium, MySQL), HTML, Jinja2\n\nKey Skills: Full-Stack Development, Geospatial Computing, Database Management, API Integration",
+      "Enhanced tracking precision by 18% using the Haversine formula with 1-second interval location updates.\n\nRecorded 96.3% efficiency in toll calculation across 500+ test scenarios, including multi-zone travel.\n\nLowered manual intervention by 90%, automating vehicle registration, toll deduction, and alert generation.",
   },
 ];
 
 export const projects = [
   {
-    title: "MediBot AI Medical Assistant Platform",
+    title: "MediBot – Agentic AI Healthcare Assistant",
     description:
-      "End-to-end AI medical assistant featuring symptom intake, AI-driven response generation, patient-facing chat flows, secure user authentication, medical conversation history, and model API integrations.",
+      "Healthcare AI assistant with 6 specialized AI agents supporting 13 languages and voice interaction. Integrates Gemini, Pinecone, and Tavily for RAG-based medical retrieval and real-time web search, and automates booking, rescheduling, and cancellation via Google Calendar API and OAuth 2.0.",
     tags: [
-      "Python",
-      "React",
-      "Node.js / Express",
-      "FastAPI",
-      "OpenAI API",
-      "MongoDB / PostgreSQL",
-      "Git / GitHub",
+      "Agentic AI",
+      "Gemini",
+      "Pinecone",
+      "Tavily",
+      "RAG",
+      "Google Calendar API",
+      "OAuth 2.0",
     ],
     icon: "FaStethoscope",
     overview: {
@@ -189,10 +196,10 @@ export const projects = [
     live: "https://medi-bot-ai-medical-assistant-platf.vercel.app/",
   },
   {
-    title: "Holistic Differential Diagnosis System (iCliniq)",
+    title: "Holistic Differential Diagnosis System Using EHR/EMR Data",
     description:
-      "AI-powered medical assistant that predicts possible diseases from symptoms and EHR/EMR data, tracks patient history, and provides recommendations through a Flask/React web interface.",
-    tags: ["Python", "FastAPI", "Machine Learning", "NLP", "MongoDB", "React"],
+      "Attained 95.6% diagnostic accuracy using hybrid ML and rule-based logic over symptom and EHR/EMR data. Leveraged pre-trained BERT models for real-time symptom analysis, improving speed by 30%.",
+    tags: ["Python", "BERT", "NLP", "Machine Learning", "FastAPI", "MongoDB"],
     icon: "FaUserMd",
     overview: {
       src: "/project-overviews/icliniq-logo.jpg",
@@ -209,10 +216,10 @@ export const projects = [
       "https://github.com/Edward-Samuel/Holistic-Differential-Diagnosis-System-Using-EHR-EMR-Data",
   },
   {
-    title: "Paddy Leaf Disease Classification",
+    title: "Plant Disease Classification Using Deep Learning",
     description:
-      "Deep-learning crop-disease classifier using CNN (ResNet) and Vision Transformer (ViT) architectures, achieving 97% testing accuracy across multiple paddy leaf conditions.",
-    tags: ["Python", "CNN", "ResNet", "Vision Transformer", "Git / GitHub"],
+      "Delivered 97% test accuracy using CNN (ResNet) and Vision Transformer (ViT) models on a dataset of 1,200+ leaf images, cutting manual disease diagnosis time by 80% through automated inference.",
+    tags: ["Python", "CNN", "ResNet", "Vision Transformer", "Deep Learning"],
     icon: "FaLeaf",
     overview: {
       src: "/project-overviews/plant-disease-plot.png",
@@ -228,9 +235,9 @@ export const projects = [
     github: "https://github.com/Edward-Samuel/Plant-disease-classifier",
   },
   {
-    title: "Webpage Readability & Simplified View (Samsung Prism)",
+    title: "Webpage Article Detection and Simplified View (Samsung PRISM)",
     description:
-      "ML-based browser reader mode that detects webpage readability with >95% accuracy and extracts clean content without ads or popups, integrated as a Chrome extension with multi-language and mobile support.",
+      "ML algorithms achieving 96% accuracy in isolating primary content from ads and noise. Enhanced readability for 1,000+ test users and minimized average page load clutter by 85% via a Chrome extension.",
     tags: [
       "Python",
       "Machine Learning",
@@ -255,9 +262,9 @@ export const projects = [
       "https://github.com/Edward-Samuel/Webpage_article_detection_and_Simplified_view_using_AI_ML",
   },
   {
-    title: "GPS Toll-Based Simulation System",
+    title: "GPS Toll-Based System Simulation Using Python",
     description:
-      "Flask web app that automates toll collection using GPS tracking and geofencing, calculates charges based on vehicle movement, updates a MySQL wallet, and visualizes routes with Folium maps.",
+      "Enhanced tracking precision by 18% using the Haversine formula with 1-second interval updates. Recorded 96.3% efficiency across 500+ multi-zone test scenarios and lowered manual intervention by 90%.",
     tags: ["Python", "Flask", "Geopy", "Folium", "MySQL", "HTML", "Jinja2"],
     icon: "FaMapMarkedAlt",
     overview: {
