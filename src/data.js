@@ -16,7 +16,7 @@ export const profile = {
     "https://drive.google.com/uc?export=download&id=1-Mc8bQ8g-5_y4VKQY0BDGsVhfatGDqiw",
   resumeFallback: "/Profile.pdf",
   summary:
-    "AI/ML Developer experienced in building LLM-powered applications, multi-agent systems, RAG pipelines, and intelligent automation workflows. Skilled in AI model integration, vector databases, and backend development for real-world AI solutions.\n\nB.Tech graduate in Artificial Intelligence and Data Science from Coimbatore Institute of Technology (CIT ’26, CGPA 9.0), with hands-on work spanning document analysis, regulatory compliance, semantic video search, healthcare AI assistants, computer vision, and full-stack web engineering.",
+    "AI/ML Developer experienced in building LLM-powered applications, multi-agent systems, RAG pipelines, and intelligent automation workflows. Skilled in AI model integration, vector databases, and backend development for real-world AI solutions.\n\nB.Tech graduate in Artificial Intelligence and Data Science from Coimbatore Institute of Technology (CIT ’26, CGPA 8.99), with hands-on work spanning document analysis, regulatory compliance, semantic video search, healthcare AI assistants, computer vision, and full-stack web engineering.",
 };
 
 export const greetings = [
@@ -42,7 +42,7 @@ export const bio = {
   education: {
     degree: "B.Tech. Artificial Intelligence and Data Science",
     college: "Coimbatore Institute of Technology",
-    duration: "2022 – 2026 · CGPA: 9.0",
+    duration: "2022 – 2026 · CGPA: 8.99",
   },
 };
 
