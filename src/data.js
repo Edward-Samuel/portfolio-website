@@ -167,6 +167,24 @@ export const experiences = [
 
 export const projects = [
   {
+    title: "RAG-Based Chatbot",
+    description:
+      "Production-grade multi-source RAG chatbot powered by Google Gemma (gemma-4-26b-a4b-it) and Gemini embeddings with automatic quota fallback. Supports PDF, TXT, DOCX, CSV, XLSX, web URLs, pasted text, and multilingual YouTube transcripts with per-user Pinecone Serverless namespaces, Firestore chat history, and SSE token streaming.",
+    tags: [
+      "Python",
+      "FastAPI",
+      "React",
+      "Gemma",
+      "Gemini Embeddings",
+      "Pinecone",
+      "Firestore",
+      "SSE",
+    ],
+    icon: "FaRobot",
+    github: "https://github.com/Edward-Samuel/RAG-based-chatbot",
+    live: "https://rag-based-chatbot-seven.vercel.app/",
+  },
+  {
     title: "MediBot – Agentic AI Healthcare Assistant",
     description:
       "Healthcare AI assistant with 6 specialized AI agents supporting 13 languages and voice interaction. Integrates Gemini, Pinecone, and Tavily for RAG-based medical retrieval and real-time web search, and automates booking, rescheduling, and cancellation via Google Calendar API and OAuth 2.0.",

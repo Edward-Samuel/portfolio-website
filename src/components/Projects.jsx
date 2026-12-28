@@ -4,6 +4,7 @@ import {
   FaLeaf,
   FaChrome,
   FaMapMarkedAlt,
+  FaRobot,
   FaGithub,
   FaExternalLinkAlt,
 } from 'react-icons/fa'
@@ -16,6 +17,7 @@ const iconMap = {
   FaLeaf,
   FaChrome,
   FaMapMarkedAlt,
+  FaRobot,
 }
 
 function ProjectCard({ project, index }) {
